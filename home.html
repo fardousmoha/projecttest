@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — My Website</title>
+  <meta name="description" content="A clean, responsive home page template." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{--accent:#4F46E5;--muted:#6B7280;--bg:#F8FAFC}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;background:var(--bg);color:#0F172A}
+    .container{max-width:1100px;margin:0 auto;padding:1.25rem}
+    header{background:white;border-radius:12px;padding:0.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .brand{display:flex;align-items:center;gap:0.75rem}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#06B6D4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:1rem;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:1.25rem;align-items:center;margin-top:1rem}
+    .hero-card{background:white;padding:2rem;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.06)}
+    .hero h1{font-size:1.75rem;margin:0 0 0.5rem}
+    .hero p{margin:0 0 1.25rem;color:var(--muted)}
+    .btn{display:inline-block;padding:0.6rem 1rem;border-radius:8px;background:var(--accent);color:white;font-weight:700;text-decoration:none}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+    .card{background:white;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.05)}
+    .card h3{margin:0 0 0.5rem}
+    footer{margin-top:1.25rem;text-align:center;color:var(--muted);font-size:0.95rem}
+    @media(min-width:800px){
+      .hero{grid-template-columns:1fr 420px}
+      .hero h1{font-size:2rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div style="font-weight:800">My Website</div>
+          <div style="font-size:0.85rem;color:var(--muted)">Simple. Fast. Responsive.</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="hero-card">
+        <h1>Welcome — clean HTML home page</h1>
+        <p>This is a minimal, responsive home page template you can use to start any project. It includes a header, hero area, feature cards, and footer — all in a single file.</p>
+        <a class="btn" href="#contact">Get Started</a>
+
+        <div class="features" id="features" style="margin-top:1.25rem">
+          <div class="card">
+            <h3>Responsive</h3>
+            <p style="color:var(--muted)">Looks good on phones, tablets, and desktops.</p>
+          </div>
+          <div class="card">
+            <h3>Lightweight</h3>
+            <p style="color:var(--muted)">No frameworks required — just plain HTML + CSS.</p>
+          </div>
+          <div class="card">
+            <h3>Customizable</h3>
+            <p style="color:var(--muted)">Change colors, fonts, and layout easily.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card" style="height:100%">
+        <h3>Latest</h3>
+        <p style="color:var(--muted);margin-bottom:1rem">Quick links and calls-to-action for your visitors.</p>
+        <ul style="padding-left:1.1rem;margin:0;color:var(--muted)">
+          <li><a href="#" style="text-decoration:none;color:inherit">View portfolio</a></li>
+          <li><a href="#" style="text-decoration:none;color:inherit">Read the blog</a></li>
+          <li><a href="#contact" style="text-decoration:none;color:inherit">Contact sales</a></li>
+        </ul>
+      </aside>
+    </main>
+
+    <section id="pricing" style="margin-top:1rem">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem">
+        <div class="card">
+          <h3>Free</h3>
+          <p style="color:var(--muted)">Basic starter site</p>
+        </div>
+        <div class="card">
+          <h3>Pro</h3>
+          <p style="color:var(--muted)">Extra features & priority support</p>
+        </div>
+        <div class="card">
+          <h3>Enterprise</h3>
+          <p style="color:var(--muted)">Custom solutions for teams</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:1rem">
+      <div class="card">
+        <h3>Contact</h3>
+        <p style="color:var(--muted)">Have questions? Send an email to <a href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> My Website — Built with ❤️
+    </footer>
+  </div>
+
+  <script>
+    // small script: update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
